@@ -88,3 +88,9 @@ kernelsu/ksud-A366BXXSCCZH1-kdp                      4764288 bytes
 ```
 
 Hardware execution is pending on an `SM-A366B`.
+
+## Related build
+
+`A366BXXSBCZG1` ships the same 6.6.98 layout and is covered by the separate
+`a36xq-A366BXXSBCZG1` profile, which differs only in
+`SLIDE_NFULNL_LOGGER_NAME_OFF` (`0x0174a916`; ZH1 uses `0x0174a88c`).

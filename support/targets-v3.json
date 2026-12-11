@@ -274,6 +274,24 @@
       }
     },
     {
+      "payloadId": "a36xq-A366BXXSBCZG1",
+      "displayName": "Galaxy A36 5G SM-A366B | Kernel 6.6.98 (A366BXXSBCZG1)",
+      "models": [
+        "SM-A366B"
+      ],
+      "kernelVersions": [
+        "6.6.98"
+      ],
+      "exploit": {
+        "url": "https://raw.githubusercontent.com/GhostedInStereo-ux/Root-My-Galaxy-Payloads/main/artifacts/a36xq-A366BXXSBCZG1/cve-2026-43499-app.so",
+        "size": 104128
+      },
+      "kernelsu": {
+        "url": "https://raw.githubusercontent.com/GhostedInStereo-ux/Root-My-Galaxy-Payloads/main/kernelsu/ksud-A366BXXSBCZG1-kdp",
+        "size": 4756224
+      }
+    },
+    {
       "payloadId": "dm3q-S918BXXSAFZF5",
       "displayName": "Galaxy S23 Ultra SM-S918B | Kernel 5.15.189 (S918BXXSAFZF5)",
       "models": [
